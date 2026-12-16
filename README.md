@@ -1,7 +1,6 @@
 ## Hi there 👋
 
-<div style="display:flex; flex-wrap: wrap;">
-<img class="child" style="margin: 1vw" src="https://ghstats.dev/api/card?username=caiopsq&theme=light&border_radius=20&hide=stars" alt="GitHub Stats Card" width="412px"/>
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=[anuraghazra](caiopsq))](https://github.com/stats-organization/github-stats-extended)
 
 <div style="display: flex; flex-direction: column">
 <img class="child" style="margin: 1vw" src="https://ghstats.dev/api/langs?username=caiopsq&theme=light&border_radius=20" alt="Top Languages"  width="412px"/>
