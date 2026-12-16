@@ -1,14 +1,17 @@
 ## Hi there 👋
 
+<div align="left">
+  <a>
+    <img align="top" width="32%" src="https://github-stats-extended.vercel.app/api?username=caiopsq&theme=dark_github" alt="GitHub Stats"/>
+  </a>
+  <a>
+    <img align="top" width="32%" src="https://github-stats-extended.vercel.app/api/top-langs?username=caiopsq&layout=donut-vertical&langs_count=6&theme=dark_github" alt="Top Languages"/>
+  </a>
+  <a>
+   
+  </a>
 
-
-<div style="display: flex; flex-direction: row">
-  
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=caiopsq&theme=dark_github)](https://github.com/stats-organization/github-stats-extended)
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=caiopsq&layout=donut-vertical&langs_count=6&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&layout=donut-vertical&langs_count=6&theme=dark_github)
 </div>
-
 <!--
 **caiopsq/caiopsq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
