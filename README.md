@@ -1,12 +1,12 @@
 ## Hi there 👋
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=[anuraghazra](caiopsq))](https://github.com/stats-organization/github-stats-extended)
 
-<div style="display: flex; flex-direction: column">
-<img class="child" style="margin: 1vw" src="https://ghstats.dev/api/langs?username=caiopsq&theme=light&border_radius=20" alt="Top Languages"  width="412px"/>
 
-<img class="child" style="margin: 1vw" src="https://ghstats.dev/api/sparkline?username=caiopsq&theme=light&days=365&width=320&height=80&border_radius=20" alt="Contribution Sparkline" />
-</div>
+<div style="display: flex; flex-direction: row">
+  
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=caiopsq&theme=dark_github)](https://github.com/stats-organization/github-stats-extended)
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=caiopsq&layout=donut-vertical&langs_count=6&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&layout=donut-vertical&langs_count=6&theme=dark_github)
 </div>
 
 <!--
